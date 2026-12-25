@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "boredom",
+  "version": "1.0.0",
+  "name": "Boredom",
+  "description": "Press a key. Cure your boredom.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["boredom.Boredom"],
+    "modmenu": ["boredom.BoredomModMenu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "modmenu": "*"
+  }
+}
